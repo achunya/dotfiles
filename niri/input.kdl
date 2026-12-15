@@ -1,0 +1,25 @@
+input {
+    keyboard {
+        xkb {
+            layout "jp,kz"
+            variant ",ext"
+            options "grp:alt_shift_toggle,caps:escape"
+        }
+    }
+    touchpad { 
+        tap
+        accel-speed 0.3
+    }
+    mouse { 
+        accel-profile "flat"
+    }
+}
+// Gestures
+gestures {
+    dnd-edge-workspace-switch {
+        trigger-height 10
+        delay-ms 100
+        max-speed 100
+    }
+}
+

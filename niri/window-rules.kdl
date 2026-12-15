@@ -1,0 +1,26 @@
+window-rule {
+    match is-active=false
+    opacity 0.75
+}
+window-rule {
+    match is-active=true
+    opacity 1.0
+}
+window-rule {
+    match app-id="feh"
+    match app-id="nm-connection-editor"
+    match app-id="blueman-manager"
+    match app-id="pavucontrol"
+    match app-id="copyq"
+    open-floating true
+
+    min-width 450
+    max-width 450
+    min-height 300
+    max-height 300
+}
+window-rule {
+    match app-id="firefox"
+    match app-id="telegram-desktop"
+    open-maximized true
+}

@@ -30,6 +30,7 @@ alias sb="nvim ~/.bashrc"
 
 alias stc="nvim ~/.config/niri/config.kdl"
 alias cdh="cd ~/.config/hypr"
+alias cdn="cd ~/.config/niri"
 alias cds="cd ~/.config/niri/scripts"
 
 alias ff="fastfetch"
@@ -43,6 +44,7 @@ alias lec="cd ~/Documents/university/lectures"
 alias as="cd ~/Documents/university/Assignments"
 alias sl="cd ~/Documents/university/Syllabys"
 alias cmp="g++ -o exec"
+alias cmc="gcc -o exec"
 
 alias ps="paru -S"  
 alias pu="paru -Syu"
@@ -74,3 +76,4 @@ alias zlm="zellij -l monitor"
 alias his='history | grep '
 alias lls='ls -l --color=auto'
 alias em="emacs -nw"
+source ~/venv/bin/activate
