@@ -1,0 +1,22 @@
+# Many gigabytes. Asked during install.
+# Creative
+blender
+gimp
+kdenlive
+obs-studio
+audacity
+lmms
+
+# LaTeX
+texlive-meta
+
+# Virtual machines
+qemu-full
+virt-manager
+virt-viewer
+dnsmasq
+libguestfs
+
+# Building Arch images
+archiso
+ventoy-bin

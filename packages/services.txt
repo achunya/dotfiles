@@ -1,0 +1,11 @@
+# System services install.sh turns on, if they are installed
+NetworkManager.service
+bluetooth.service
+ly@tty2.service
+keyd.service
+tlp.service
+tlp-pd.service
+cronie.service
+docker.service
+tailscaled.service
+libvirtd.socket

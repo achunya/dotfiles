@@ -1,136 +1,114 @@
+/* ── Crimson palette ─────────────────────────────── */
+@define-color bg      #171216;
+@define-color raised  #241a20;
+@define-color border  #3a2a30;
+@define-color dim     #8a777d;
+@define-color fg      #d9cdd0;
+@define-color bright  #f5ecee;
+@define-color accent  #dc143c;
+@define-color red     #e8475f;
+@define-color select  #5c0a1a;
+
 * {
   font-family: "JetBrainsMono Nerd Font", "Symbols Nerd Font", monospace;
   font-size: 12px;
   min-height: 0;
-  color: #D8DEE9;
 }
 
 window#waybar {
-  background-color: #2E3440;
+  background-color: @bg;
+  color: @fg;
   border-radius: 10px;
   padding: 4px 10px;
 }
 
-#custom-arch {
-  background-color: #3B4252;
-  padding: 2px 8px;
-  border-radius: 8px;
-  margin: 0 2px;
-}
-
-#workspaces {
-    margin: 0 4px;
-    padding: 2px 10px;
-    border-radius: 10px;
-    background: #2e3440;
-    padding: 2px;
-}
-
-#workspaces button {
-    color: #d8dee9; 
-    background: transparent;
-    padding: 4px 8px;
-    font-size: 14px;
-    border-radius: 6px;
-    transition: background 0.2s ease, color 0.2s ease;
-}
-
-#workspaces button.persistent {
-    color: #7c818c;
-    font-size: 12px;
-}
-
-#workspaces button:hover {
-    background: #434c5e;
-    color: #eceff4;
-}
-
-#workspaces button.active {
-    background: #5e81ac;
-    color: #eceff4;
-}
-
-#hyprland-window {
-  background-color: #3B4252;
-  padding: 2px 8px;
-  border-radius: 8px;
-  margin: 0 2px;
-}
-
-#language {
-  background-color: #3B4252;
-  padding: 2px 8px;
-  border-radius: 8px;
-  margin: 0 2px;
-}
-
-#clock {
-  background-color: #3B4252;
+/* ── Modules ─────────────────────────────────────── */
+#custom-arch,
+#window,
+#language,
+#clock,
+#custom-playerctl,
+#cpu,
+#memory,
+#pulseaudio,
+#backlight,
+#battery,
+#network,
+#tray,
+#custom-swaync {
+  background-color: @raised;
+  color: @fg;
   padding: 2px 8px;
   border-radius: 8px;
   margin: 0 2px;
 }
 
 #custom-playerctl {
-  background-color: #3B4252;
   min-width: 100px;
-  padding: 2px 8px;
-  border-radius: 8px;
-  margin: 0 2px;
 }
 
-#cpu {
-  background-color: #3B4252;
-  padding: 2px 8px;
-  border-radius: 8px;
-  margin: 0 2px;
+/* The one crimson accent */
+#custom-arch {
+  color: @red;
+  font-weight: bold;
 }
 
-#memory {
-  background-color: #3B4252;
-  padding: 2px 8px;
-  border-radius: 8px;
-  margin: 0 2px;
+/* Clickable modules react to the mouse */
+#custom-arch:hover,
+#language:hover,
+#custom-playerctl:hover,
+#pulseaudio:hover {
+  background-color: @select;
+  color: @bright;
 }
 
-#pulseaudio {
-  background-color: #3B4252;
-  padding: 2px 8px;
-  border-radius: 8px;
-  margin: 0 2px;
+#pulseaudio.muted {
+  color: @dim;
 }
 
-#backlight {
-  background-color: #3B4252;
-  padding: 2px 8px;
-  border-radius: 8px;
-  margin: 0 2px;
+/* No empty box when no window is open */
+window#waybar.empty #window {
+  background-color: transparent;
 }
 
-#custom-batteries {
-  background-color: #3B4252;
-  padding: 2px 8px;
-  border-radius: 8px;
-  margin: 0 2px;
+/* ── Workspaces (used if you add "niri/workspaces") ─ */
+#workspaces {
+  margin: 0 4px;
+  padding: 2px;
+  border-radius: 10px;
+  background-color: @bg;
 }
 
-#network {
-  background-color: #3B4252;
-  padding: 2px 8px;
-  border-radius: 8px;
-  margin: 0 2px;
+#workspaces button {
+  color: @fg;
+  background: transparent;
+  padding: 4px 8px;
+  font-size: 14px;
+  border-radius: 6px;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
-#tray {
-  background-color: #3B4252;
-  padding: 2px 8px;
-  border-radius: 8px;
-  margin: 0 2px;
+#workspaces button.empty {
+  color: @dim;
 }
 
-#custom-swaync {
-  background-color: #3B4252;
-  padding: 2px 8px;
+#workspaces button:hover {
+  background: @border;
+  color: @bright;
+}
+
+#workspaces button.active {
+  background: @accent;
+  color: @bright;
+}
+
+/* ── Tooltips ────────────────────────────────────── */
+tooltip {
+  background-color: @raised;
+  border: 1px solid @border;
   border-radius: 8px;
-  margin: 0 2px;
+}
+
+tooltip label {
+  color: @fg;
 }

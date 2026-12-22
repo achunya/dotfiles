@@ -1,0 +1,26 @@
+# Core Settings
+font=Inconsolata 12
+background-color=#171216f2
+text-color=#d9cdd0ff
+border-color=#3a2a30ff
+progress-color=over #5c0a1aff
+border-size=2
+border-radius=10
+
+# Layout & Dimensions
+width=300
+height=110
+margin=10
+padding=12
+default-timeout=5000
+max-visible=5
+
+# Urgency Overrides
+[urgency=low]
+text-color=#8a777dff
+default-timeout=3000
+
+# Amber, so real problems stand out from the crimson
+[urgency=critical]
+border-color=#ffb000ff
+default-timeout=0

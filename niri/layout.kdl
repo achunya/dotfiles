@@ -1,7 +1,9 @@
 layout {
     gaps 6.5
     border {
-        off
+        width 2
+        active-color "#DC143C"
+        inactive-color "#3A2A30"
     }
     preset-column-widths {
         proportion 0.33333
@@ -10,7 +12,9 @@ layout {
     }
     default-column-width { proportion 0.5; }
     focus-ring {
-        off
+        width 1
+        active-color "#DC143C"
+        inactive-color "#3A2A30"
     }
 }
 // Overview

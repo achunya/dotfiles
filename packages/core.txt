@@ -1,0 +1,47 @@
+# Terminal, shell and everyday command-line tools. Always installed.
+base-devel
+git
+github-cli
+openssh
+rsync
+curl
+wget
+unzip
+zip
+jq
+man-db
+man-pages
+python
+
+# Shells, terminal, editor
+fish
+zsh
+foot
+zellij
+neovim
+vim
+nodejs
+npm
+
+# Finding and viewing things
+ripgrep
+fd
+fzf
+bat
+zoxide
+tree
+less
+yazi
+ncdu
+trash-cli
+lazygit
+
+# System
+btop
+htop
+glances
+fastfetch
+bind
+lsof
+pacman-contrib
+cronie

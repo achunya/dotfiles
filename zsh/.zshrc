@@ -60,8 +60,9 @@ alias sps="paru -S"
 alias spu="paru -Syu"
 alias spr="paru -Rns"
 
-# Danger zone
-alias rm='rm -rf'
+# Safe delete: rm asks per file, rmd deletes a folder and asks once
+alias rm='rm -i'
+alias rmd='rm -rI'
 
 # Git Aliases
 alias ga='git add'

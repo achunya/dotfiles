@@ -1,0 +1,20 @@
+# What gets saved and installed. Used by both update.sh and install.sh.
+# To add an app, add a line here and run ./update.sh
+# A path ending in / is a whole folder. Files under /etc use sudo.
+#
+# name      in this repo             on the computer
+fish        fish/                    ~/.config/fish/
+foot        foot/                    ~/.config/foot/
+zellij      zellij/                  ~/.config/zellij/
+nvim        nvim/                    ~/.config/nvim/
+niri        niri/                    ~/.config/niri/
+hypr        hypr/                    ~/.config/hypr/
+waybar      waybar/                  ~/.config/waybar/
+fuzzel      fuzzel/                  ~/.config/fuzzel/
+mako        mako/                    ~/.config/mako/
+gtk         gtk-3.0/settings.ini     ~/.config/gtk-3.0/settings.ini
+alacritty   alacritty/               ~/.config/alacritty/
+bash        bash/.bashrc             ~/.bashrc
+zsh         zsh/.zshrc               ~/.zshrc
+vim         vim/.vimrc               ~/.vimrc
+keyd        keyd/default.conf        /etc/keyd/default.conf

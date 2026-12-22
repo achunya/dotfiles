@@ -28,7 +28,7 @@ alias snv="sudo nvim"
 alias s="source ~/.bashrc"  
 alias sb="nvim ~/.bashrc"  
 
-alias stc="nvim ~/.config/niri/config.kdl"
+alias stc="cd ~/.config/niri && nvim ~/.config/niri/config.kdl"
 alias cdh="cd ~/.config/hypr"
 alias cdn="cd ~/.config/niri"
 alias cds="cd ~/.config/niri/scripts"
@@ -38,19 +38,15 @@ alias ff="fastfetch"
 alias dc="cd ~/Documents"
 alias dw="cd ~/Downloads"
 alias code="cd ~/Documents/code"
-alias alg="cd ~/Documents/code/alg"
-alias uni="cd ~/Documents/university"
-alias lec="cd ~/Documents/university/lectures"
-alias as="cd ~/Documents/university/Assignments"
-alias sl="cd ~/Documents/university/Syllabys"
 alias cmp="g++ -o exec"
 alias cmc="gcc -o exec"
 
-alias ps="paru -S"  
-alias pu="paru -Syu"
-alias pr="paru -Rns"
+alias sps="paru -S"  
+alias spu="paru -Syu"
+alias spr="paru -Rns"
 
-alias rm='rm -rf'
+alias rm='rm -i'
+alias rmd='rm -rI'
 
 alias ga='git add'
 alias gc='git commit -v'
@@ -75,5 +71,4 @@ alias zlm="zellij -l monitor"
 
 alias his='history | grep '
 alias lls='ls -l --color=auto'
-alias em="emacs -nw"
-source ~/venv/bin/activate
+[ -f ~/venv/bin/activate ] && source ~/venv/bin/activate

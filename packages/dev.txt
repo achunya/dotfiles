@@ -1,0 +1,26 @@
+# Programming and coursework. Asked during install.
+code
+zed
+gdb
+clang
+cmake
+meson
+ninja
+go
+rust
+jdk-openjdk
+dotnet-sdk
+uv
+pnpm
+postgresql
+docker
+docker-compose
+jupyter-notebook
+python-numpy
+python-pandas
+python-matplotlib
+python-seaborn
+python-nltk
+android-tools
+wireshark-qt
+tailscale

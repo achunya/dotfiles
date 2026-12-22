@@ -3,12 +3,12 @@
   "position": "top",
   "modules-left": [ "custom/arch", "niri/window", "niri/language" ],
   "modules-center": [ "clock" , "custom/playerctl" ],
-  "modules-right": [ "cpu", "memory", "pulseaudio", "backlight", "custom/batteries", "tray" , "custom/swaync"],
+  "modules-right": [ "cpu", "memory", "pulseaudio", "backlight", "battery", "tray" ],
 
   "custom/arch": {
     "format": "",
     "tooltip": false,
-    "on-click": "rofi -show drun",
+    "on-click": "fuzzel",
     "interval": 0
   },
 
@@ -18,10 +18,10 @@
   },
 
   "niri/language": {
-    "format-en": "us",
-    "format-ru": "ru",
+    "format-ja": "jp",
+    "format-kk": "kz",
     "tooltip": false,
-    "on-click": "hyprctl switchxkblayout 0 next",
+    "on-click": "niri msg action switch-layout next",
     "interval": 1
   },
 
@@ -32,7 +32,7 @@
   },
 
   "custom/playerctl": {
-    "exec": "playerctl metadata --format '{{ artist }} - {{ title }}' | cut -c1-40 || echo 'No Music'",
+    "exec": "playerctl metadata --format '{{ artist }} - {{ title }}' 2>/dev/null",
     "interval": 2,
     "max-length": 30,
     "on-click-middle": "playerctl play-pause",
@@ -45,7 +45,7 @@
   },
 
   "memory": {
-    "format": " {used}MB"
+    "format": " {used:0.2f}GB"
   },
 
   "pulseaudio": {
@@ -63,45 +63,9 @@
     "on-scroll-down": "brightnessctl set 5%-"
   },
 
-  "custom/batteries": {
-    "exec": "~/.config/niri/scripts/battery.sh",
-    "interval": 2,
-    "return-type": "json"
-  },
-
-  "network": {
-    "format-wifi": "  {essid}",
-    "format-ethernet": "󰈁  Wired",
-    "format-disconnected": "󰖪  Disconnected",
-    "interval": 10,
-    "tooltip": true,
-    "on-click": "kitty nmtui"
-  },
-
   "tray": {
     "icon-size": 18,
     "spacing": 4
-  },
-
-  "custom/swaync": {
-    "tooltip": false,
-    "format": "{} {icon}",
-    "format-icons": {
-      "notification": "󱅫",
-      "none": "",
-      "dnd-notification": " ",
-      "dnd-none": "󰂛",
-      "inhibited-notification": " ",
-      "inhibited-none": "",
-      "dnd-inhibited-notification": " ",
-      "dnd-inhibited-none": " "
-    },
-    "return-type": "json",
-    "exec-if": "which swaync-client",
-    "exec": "swaync-client -swb",
-    "on-click": "sleep 0.1 && swaync-client -t -sw",
-    "on-click-right": "sleep 0.1 && swaync-client -d -sw",
-    "escape": true
   }
 }
 

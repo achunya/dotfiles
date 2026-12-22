@@ -1,0 +1,95 @@
+# The niri desktop. Always installed.
+niri
+xwayland-satellite
+xdg-desktop-portal
+xdg-desktop-portal-gnome
+xdg-desktop-portal-gtk
+# niri's file picker needs nautilus, even if you use thunar
+nautilus
+uwsm
+ly
+
+# Bar, launcher, notifications, wallpaper, lock
+waybar
+fuzzel
+mako
+libnotify
+swaybg
+awww
+imagemagick
+hypridle
+hyprlock
+hyprpicker
+menu-qalc-wayland-git
+
+# Clipboard, brightness, screen recording
+wl-clipboard
+xclip
+copyq
+brightnessctl
+wf-recorder
+gpu-screen-recorder
+wl-mirror
+ydotool
+
+# Sound
+pipewire
+pipewire-alsa
+pipewire-audio
+pipewire-jack
+pipewire-pulse
+wireplumber
+pavucontrol
+pamixer
+playerctl
+
+# Network and bluetooth
+networkmanager
+network-manager-applet
+nm-connection-editor
+bluez
+bluez-utils
+blueman
+
+# Files, passwords, permissions
+thunar
+thunar-volman
+tumbler
+gvfs
+gvfs-mtp
+gvfs-smb
+gnome-keyring
+polkit-gnome
+xdg-user-dirs
+xdg-utils
+
+# Viewers
+papers
+loupe
+
+# Look
+papirus-icon-theme
+papirus-folders-git
+bibata-cursor-theme-bin
+gnome-themes-extra
+dconf
+nwg-look
+qt5ct
+qt6ct
+qt5-wayland
+qt6-wayland
+ttf-inconsolata
+ttf-jetbrains-mono-nerd
+ttf-nerd-fonts-symbols
+noto-fonts
+noto-fonts-cjk
+noto-fonts-emoji
+ttf-liberation
+
+# Laptop
+keyd
+tlp
+tlp-pd
+acpi
+zram-generator
+ufw

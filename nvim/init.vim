@@ -45,7 +45,7 @@ Plug 'neoclide/coc.nvim', {'branch': 'release'}
 call plug#end()
 
 " --- Theme ---
-colorscheme iceberg 
+colorscheme crimson
 
 " --- Keybindings ---
 nnoremap <C-p> :PlugInstall<CR>
@@ -63,19 +63,19 @@ nnoremap <C-Left> <C-w>h
 nnoremap <C-Right> <C-w>l
 
 " --- Lualine & Treesitter Setup (Lua) ---
-lua << EOF
-require('lualine').setup {
-  options = {
-    theme = 'iceberg_dark', 
-    section_separators = {'', ''},
-    component_separators = {'', ''},
-  }
-}
+"lua << EOF
+"require('lualine').setup {
+"  options = {
+"    theme = 'iceberg_dark', 
+"    section_separators = {'', ''},
+"    component_separators = {'', ''},
+"  }
+"}
 
-require'nvim-treesitter.configs'.setup {
-  highlight = { enable = true },
-}
-EOF
+"require'nvim-treesitter.configs'.setup {
+"  highlight = { enable = true },
+"}
+"EOF
 
 autocmd VimEnter * NERDTree | wincmd p
 autocmd BufEnter * if tabpagenr('$') == 1 && winnr('$') == 1 && exists('b:NERDTree') && b:NERDTree.isTabTree() | quit | endif

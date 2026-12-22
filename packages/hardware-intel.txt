@@ -1,0 +1,7 @@
+# Picked automatically on Intel CPUs
+intel-ucode
+sof-firmware
+vulkan-intel
+libva-utils
+# Hardware video decoding (Intel from about 2014 onwards)
+intel-media-driver

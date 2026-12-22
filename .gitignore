@@ -1,11 +1,15 @@
 .DS_Store
 *.swp
 *~
+*.bak
+*.bak.*
 *.log
 .bash_history
 .zsh_history
 *.key
 *.pem
+*.env
 id_ed25519*
 id_rsa*
+fish_variables
 niri/state.kdl

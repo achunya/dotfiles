@@ -1,0 +1,21 @@
+# Everyday apps. Asked during install.
+firefox
+chromium
+telegram-desktop
+spotify-launcher
+obsidian
+onlyoffice-bin
+vlc
+# VLC cannot play H.264/H.265 video (most MP4 files) without this
+vlc-plugin-ffmpeg
+rclone
+pdftk
+
+# Games (steam needs the multilib repo, which install.sh turns on)
+steam
+prismlauncher
+retroarch
+libretro-genesis-plus-gx
+libretro-mgba
+libretro-nestopia
+libretro-snes9x
