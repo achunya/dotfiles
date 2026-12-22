@@ -1,13 +1,13 @@
 " ~/.config/nvim/colors/crimson.vim
 " Dark plum background, crimson accent, muted everything else
-
+ 
 set background=dark
 highlight clear
 if exists('syntax_on')
   syntax reset
 endif
 let g:colors_name = 'crimson'
-
+ 
 " --- Palette (change colours here) ---
 let s:bg      = '#171216'
 let s:raised  = '#241a20'
@@ -27,12 +27,12 @@ let s:blue    = '#84a0c6'
 let s:rose    = '#c98ba8'
 let s:teal    = '#86b3b0'
 let s:none    = 'NONE'
-
+ 
 function! s:hi(group, fg, bg, ...) abort
   let l:style = a:0 ? a:1 : 'NONE'
   execute 'highlight' a:group 'guifg='.a:fg 'guibg='.a:bg 'gui='.l:style 'cterm='.l:style
 endfunction
-
+ 
 " --- Editor ---
 call s:hi('Normal',       s:fg,     s:bg)
 call s:hi('NormalFloat',  s:fg,     s:raised)
@@ -73,7 +73,7 @@ call s:hi('MoreMsg',      s:green,  s:none)
 call s:hi('Question',     s:green,  s:none)
 call s:hi('ErrorMsg',     s:error,  s:none)
 call s:hi('WarningMsg',   s:warn,   s:none)
-
+ 
 " --- Code ---
 call s:hi('Comment',     s:dim,    s:none, 'italic')
 call s:hi('Statement',   s:red,    s:none)
@@ -91,7 +91,7 @@ call s:hi('Delimiter',   s:fg,     s:none)
 call s:hi('Underlined',  s:blue,   s:none, 'underline')
 call s:hi('Todo',        s:bg,     s:amber, 'bold')
 call s:hi('Error',       s:error,  s:none, 'underline')
-
+ 
 " Tree-sitter and LSP names that need more than the defaults
 highlight! link @variable           Identifier
 highlight! link @variable.parameter Identifier
@@ -103,7 +103,7 @@ highlight! link @function.builtin   Function
 highlight! link @constructor        Type
 highlight! link @module             PreProc
 highlight! link @punctuation        Delimiter
-
+ 
 " --- Git and diffs ---
 call s:hi('DiffAdd',    s:none, '#1e2a20')
 call s:hi('DiffChange', s:none, '#1f2430')
@@ -115,7 +115,7 @@ call s:hi('Removed',    s:red,   s:none)
 highlight! link diffAdded   Added
 highlight! link diffChanged Changed
 highlight! link diffRemoved Removed
-
+ 
 " --- Errors and warnings (amber, so they stand out from crimson) ---
 call s:hi('DiagnosticError', s:error, s:none)
 call s:hi('DiagnosticWarn',  s:warn,  s:none)
@@ -128,7 +128,7 @@ endfor
 for [s:name, s:color] in [['Bad', s:error], ['Cap', s:blue], ['Local', s:teal], ['Rare', s:rose]]
   execute 'highlight Spell'.s:name 'guifg=NONE guibg=NONE gui=undercurl cterm=underline guisp='.s:color
 endfor
-
+ 
 " --- CoC ---
 highlight! link CocErrorSign        DiagnosticError
 highlight! link CocWarningSign      DiagnosticWarn
@@ -143,7 +143,7 @@ highlight! link CocMenuSel          PmenuSel
 call s:hi('CocSearch',        s:red,  s:none, 'bold')
 call s:hi('CocHighlightText', s:none, s:border)
 call s:hi('CocInlayHint',     s:dim,  s:none)
-
+ 
 " --- NERDTree ---
 call s:hi('NERDTreeCWD', s:red, s:none, 'bold')
 highlight! link NERDTreeDir         Directory
@@ -154,3 +154,4 @@ highlight! link NERDTreeFile        Identifier
 highlight! link NERDTreeExecFile    String
 highlight! link NERDTreeUp          Comment
 highlight! link NERDTreeHelp        Comment
+ 

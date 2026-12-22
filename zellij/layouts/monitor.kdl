@@ -1,22 +1,15 @@
+// System monitor on top, live system log below
 layout {
-    default_tab_template {
-        pane size=1 borderless=true {
-            plugin location="zellij:tab-bar"
-        }
-        children
-        pane size=2 borderless=true {
-            plugin location="zellij:status-bar"
-        }
+    pane size=1 borderless=true {
+        plugin location="tab-bar"
     }
-    tab name="Monitor" {
-        pane split_direction="horizontal" {
-            // Top half running btop
-            pane command="htop"
-            // Bottom half split vertically
-            pane split_direction="vertical" {
-                pane command="glances"
-                pane
-            }
-        }
+    pane size="65%" command="sh" name="monitor" focus=true {
+        args "-c" "if command -v btop >/dev/null; then exec btop; else exec top; fi"
+    }
+    pane command="journalctl" name="log" {
+        args "-f" "-n" "50"
+    }
+    pane size=1 borderless=true {
+        plugin location="status-bar"
     }
 }

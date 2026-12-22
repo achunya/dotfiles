@@ -1,18 +1,13 @@
-# ~/.config/fish/config.fish
-
-# ── PATH ──────────────────────────────────────────────────────
+# PATH 
 fish_add_path --global $HOME/opt/bupc/bin
-fish_add_path --global --append $HOME/.config/emacs/bin
 
 # Everything below is for interactive shells only
 status is-interactive; or return
 
-# ── Python venv ───────────────────────────────────────────────
-# Turn it on with `va`. The prompt below shows the venv name,
-# so stop activate.fish adding its own
+# Python venv 
 set -gx VIRTUAL_ENV_DISABLE_PROMPT 1
 
-# ── Colors ────────────────────────────────────────────────────
+# Colours 
 set -g fish_greeting
 set -g crimson DC143C # change this one value to re-tint everything
 
@@ -33,7 +28,7 @@ set -g fish_pager_color_prefix $crimson --bold
 set -g fish_pager_color_progress $crimson
 set -g fish_pager_color_selected_background --background=5C0A1A
 
-# ── Prompt ────────────────────────────────────────────────────
+# Prompt 
 function fish_prompt
     # user@host only over SSH
     if set -q SSH_TTY
@@ -55,7 +50,7 @@ function fish_prompt
     set_color normal
 end
 
-# ── Vi mode ───────────────────────────────────────────────────
+# Vi mode 
 set -g fish_key_bindings fish_vi_key_bindings
 
 # Cursor shape shows the mode, so hide the [I]/[N] text
@@ -66,7 +61,7 @@ set -g fish_cursor_insert line
 set -g fish_cursor_replace_one underscore
 set -g fish_cursor_visual block
 
-# fish runs this after loading the vi bindings (key names need fish 4+)
+# fish runs this after loading the vi bindings 
 function fish_user_key_bindings
     for mode in insert default
         bind -M $mode ctrl-left backward-word
@@ -77,7 +72,7 @@ function fish_user_key_bindings
     end
 end
 
-# ── Listing and color ─────────────────────────────────────────
+# Listing and color 
 # (fish already colors plain `ls`)
 alias ll 'ls -lh'
 alias la 'ls -A'
@@ -88,12 +83,11 @@ alias dir 'dir --color=auto'
 alias vdir 'vdir --color=auto'
 alias less 'less -R'
 
-# ── Safe delete ───────────────────────────────────────────────
-# Note: adding -f yourself (rm -rf) still skips the questions
+# Safe delete 
 alias rm 'rm -i' # asks about every file
 alias rmd 'rm -rI' # deletes a folder, asks once
 
-# ── Abbreviations ─────────────────────────────────────────────
+# Abbreviations 
 # These expand to the full command when you press Space or Enter
 
 # Editors
@@ -141,7 +135,7 @@ abbr -a gpl 'git pull'
 abbr -a gb 'git branch'
 
 # Zellij
-abbr -a zl 'zellij attach -c main'
+abbr -a zl zellij
 abbr -a zlr 'zellij -l regular'
 abbr -a zlc 'zellij -l coding'
 abbr -a zlm 'zellij -l monitor'
@@ -149,12 +143,11 @@ abbr -a zlm 'zellij -l monitor'
 # Python venv for coursework (turn off with `deactivate`)
 abbr -a va 'source ~/venv/bin/activate.fish'
 
-# ── Functions ─────────────────────────────────────────────────
+# Functions 
 function his --description 'Search history'
     history | grep $argv
 end
 
 function cpwd --description 'Copy current path to the clipboard'
-    # Works on Wayland (wl-clipboard) and X11 (xclip/xsel)
     echo -n $PWD | fish_clipboard_copy
 end

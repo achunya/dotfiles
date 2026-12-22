@@ -1,10 +1,4 @@
 // ~/.config/zellij/config.kdl
-// Only changed settings are listed. To see every option and its default:
-//   zellij setup --dump-config
-
-// ── Keys ─────────────────────────────────────────────────────
-// Ctrl+g unlocks Zellij's keys. Until then, Ctrl shortcuts go to
-// nvim and fish. The Alt shortcuts always work.
 keybinds preset="unlock-first"
 
 // ── Behaviour ────────────────────────────────────────────────

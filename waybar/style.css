@@ -8,20 +8,20 @@
 @define-color accent  #dc143c;
 @define-color red     #e8475f;
 @define-color select  #5c0a1a;
-
+ 
 * {
   font-family: "JetBrainsMono Nerd Font", "Symbols Nerd Font", monospace;
   font-size: 12px;
   min-height: 0;
 }
-
+ 
 window#waybar {
   background-color: @bg;
   color: @fg;
   border-radius: 10px;
   padding: 4px 10px;
 }
-
+ 
 /* ── Modules ─────────────────────────────────────── */
 #custom-arch,
 #window,
@@ -42,17 +42,18 @@ window#waybar {
   border-radius: 8px;
   margin: 0 2px;
 }
-
+ 
 #custom-playerctl {
   min-width: 100px;
 }
-
-/* The one crimson accent */
-#custom-arch {
+ 
+/* Crimson only on these two, so it stays an accent */
+#custom-arch,
+#clock {
   color: @red;
   font-weight: bold;
 }
-
+ 
 /* Clickable modules react to the mouse */
 #custom-arch:hover,
 #language:hover,
@@ -61,16 +62,16 @@ window#waybar {
   background-color: @select;
   color: @bright;
 }
-
+ 
 #pulseaudio.muted {
   color: @dim;
 }
-
+ 
 /* No empty box when no window is open */
 window#waybar.empty #window {
   background-color: transparent;
 }
-
+ 
 /* ── Workspaces (used if you add "niri/workspaces") ─ */
 #workspaces {
   margin: 0 4px;
@@ -78,7 +79,7 @@ window#waybar.empty #window {
   border-radius: 10px;
   background-color: @bg;
 }
-
+ 
 #workspaces button {
   color: @fg;
   background: transparent;
@@ -87,28 +88,29 @@ window#waybar.empty #window {
   border-radius: 6px;
   transition: background 0.2s ease, color 0.2s ease;
 }
-
+ 
 #workspaces button.empty {
   color: @dim;
 }
-
+ 
 #workspaces button:hover {
   background: @border;
   color: @bright;
 }
-
+ 
 #workspaces button.active {
   background: @accent;
   color: @bright;
 }
-
+ 
 /* ── Tooltips ────────────────────────────────────── */
 tooltip {
   background-color: @raised;
   border: 1px solid @border;
   border-radius: 8px;
 }
-
+ 
 tooltip label {
   color: @fg;
 }
+ 
