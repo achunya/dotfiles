@@ -1,6 +1,5 @@
 # Installed on this computer, but in no list. install.sh ignores this file.
 # Move a name to core, desktop, dev, apps or heavy.txt to have it installed.
-alacritty
 baobab
 base
 bluez-deprecated-tools
