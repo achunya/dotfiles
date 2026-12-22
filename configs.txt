@@ -13,7 +13,6 @@ waybar      waybar/                  ~/.config/waybar/
 fuzzel      fuzzel/                  ~/.config/fuzzel/
 mako        mako/                    ~/.config/mako/
 gtk         gtk-3.0/settings.ini     ~/.config/gtk-3.0/settings.ini
-alacritty   alacritty/               ~/.config/alacritty/
 bash        bash/.bashrc             ~/.bashrc
 zsh         zsh/.zshrc               ~/.zshrc
 vim         vim/.vimrc               ~/.vimrc
